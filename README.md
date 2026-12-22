@@ -88,4 +88,4 @@ jq empty evals/evals.json
 
 ## License
 
-MIT. See [`LICENSE`](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE). See [`LICENSE`](LICENSE).
